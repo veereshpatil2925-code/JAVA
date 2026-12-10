@@ -1,3 +1,11 @@
+/*
+ * Shows that a method can change an array passed to it.
+ *
+ * Output:
+ * 1
+ * 9
+ */
+
 public class PassingArrayinthemethods
 {
     public static void pass(int[] x )

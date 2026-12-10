@@ -1,3 +1,10 @@
+/*
+ * Doubles the elements at even indexes and adds 10 to the elements at odd indexes.
+ *
+ * Output:
+ * 2 12 6 14 12 17 16 19
+ */
+
 public class Evenindex
 {
     static void main()

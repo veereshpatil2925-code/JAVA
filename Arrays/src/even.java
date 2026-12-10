@@ -1,3 +1,16 @@
+/*
+ * Reads n numbers and prints only the even ones.
+ *
+ * Input:
+ * 6
+ * 1 2 3 4 5 6
+ *
+ * Output:
+ * Enter the number of index :- 6
+ * enter the number of elements in array:- 1 2 3 4 5 6
+ * 2 4 6
+ */
+
 import java.util.Scanner;
 
 public class even
@@ -16,7 +29,7 @@ public class even
         for (int i = 0; i < arr.length; i++)
         {
             if (arr[i] % 2 == 0)
-                System.out.print(arr[i]);
+                System.out.print(arr[i] + " ");
         }
 
     }

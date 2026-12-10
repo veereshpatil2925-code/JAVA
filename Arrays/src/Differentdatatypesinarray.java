@@ -1,4 +1,24 @@
-import com.sun.security.jgss.GSSUtil;
+/*
+ * Shows the default values of double, char and String arrays.
+ * double -> 0.0, char -> empty character (prints as a blank), String -> null
+ *
+ * Output:
+ * 0.0
+ * 0.0
+ * 0.0
+ * 0.0
+ * 0.0
+ *
+ *
+ *
+ *
+ *
+ * null
+ * null
+ * null
+ * null
+ * null
+ */
 
 public class Differentdatatypesinarray
 {

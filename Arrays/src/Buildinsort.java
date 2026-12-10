@@ -1,3 +1,11 @@
+/*
+ * Prints an array, sorts it with Arrays.sort(), then prints it again.
+ *
+ * Output:
+ * 5 4 8 75 56 9
+ * 4 5 8 9 56 75
+ */
+
 import java.util.Arrays;
 public class Buildinsort
 {

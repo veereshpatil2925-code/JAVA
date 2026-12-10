@@ -1,3 +1,11 @@
+/*
+ * Prints the largest element, then the second largest.
+ *
+ * Output:
+ * 23
+ * 8
+ */
+
 public class SecondMax
 {
     static void main(String[] args)

@@ -1,3 +1,16 @@
+/*
+ * Reads n numbers and prints the maximum.
+ *
+ * Input:
+ * 5
+ * 3 9 1 7 5
+ *
+ * Output:
+ * 5
+ * 3 9 1 7 5
+ * 9
+ */
+
 import java.util.Scanner;
 
 public class test

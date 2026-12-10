@@ -1,3 +1,11 @@
+/*
+ * Prints the smallest element, then the second smallest.
+ *
+ * Output:
+ * 1
+ * 2
+ */
+
 public class secondminimunvalue
 {
     static void main()

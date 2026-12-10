@@ -1,3 +1,17 @@
+/*
+ * Reads n numbers and prints the minimum value.
+ *
+ * Input:
+ * 5
+ * 3 9 1 7 5
+ *
+ * Output:
+ * enter the value of index :- 5
+ * enter the elements of the array :-
+ * 3 9 1 7 5
+ * 1
+ */
+
 import java.util.Scanner;
 
 public class Minimunvalue

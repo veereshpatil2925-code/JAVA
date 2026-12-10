@@ -1,3 +1,17 @@
+/*
+ * Reads n numbers and prints their sum and average.
+ *
+ * Input:
+ * 5
+ * 10 20 30 40 50
+ *
+ * Output:
+ * Enter the number of index :- 5
+ * enter the number of elements in array:- 10 20 30 40 50
+ * The sum of the array is :- 150
+ * The Average of the array is :-30.0
+ */
+
 import java.util.Scanner;
 
 public class sumandaverage
@@ -18,9 +32,9 @@ public class sumandaverage
         for (int i = 0; i < arr.length; i++)
         {
             sum += arr[i];
-            Average = sum / arr[i];
         }
-        System.out.println("The of the array is :- " + sum);
+        Average = (double) sum / arr.length;
+        System.out.println("The sum of the array is :- " + sum);
         System.out.print("The Average of the array is :-"+Average);
     }
 }

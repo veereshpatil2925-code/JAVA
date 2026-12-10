@@ -1,3 +1,11 @@
+/*
+ * Shows a shallow copy (same array) and a deep copy (Arrays.copyOf).
+ *
+ * Output:
+ * 1
+ * 1
+ */
+
 import java.util.Arrays;
 public class shallowcopyanddeepcopy
 {

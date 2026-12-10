@@ -1,3 +1,18 @@
+/*
+ * Reads n numbers into an array and prints their total.
+ *
+ * Input:
+ * 5
+ * 1 2 3 4 5
+ *
+ * Output:
+ * Enter the number of index :-
+ * 5
+ * Enter the number of elements in array:-
+ * 1 2 3 4 5
+ * 15
+ */
+
 import java.util.Scanner;
 
 public class Count

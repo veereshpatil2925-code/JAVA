@@ -1,3 +1,14 @@
+/*
+ * Reads 8 numbers into an array and prints only the negative ones.
+ *
+ * Input:
+ * 3 -1 4 -5 6 -2 7 8
+ *
+ * Output:
+ * 3 -1 4 -5 6 -2 7 8
+ * -1 -5 -2
+ */
+
 import java.util.Scanner;
 
 public class Inputinarray

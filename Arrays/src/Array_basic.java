@@ -1,3 +1,10 @@
+/*
+ * Creates arrays in two ways and prints the first element.
+ *
+ * Output:
+ * 12
+ */
+
 public class Array_basic
 {
     static void main(String[] args)

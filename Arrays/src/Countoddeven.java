@@ -1,3 +1,12 @@
+/*
+ * Prints the even elements, then counts the even and odd elements.
+ *
+ * Output:
+ * 2 4 6 8
+ * the even elements in the array is :- 4
+ * the odd elements in the array is :- 4
+ */
+
 public class Countoddeven
 {
     static void main()

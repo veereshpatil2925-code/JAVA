@@ -1,3 +1,18 @@
+/*
+ * Reads n numbers and prints their product.
+ *
+ * Input:
+ * 4
+ * 1 2 3 4
+ *
+ * Output:
+ * Enter the number of index :-
+ * 4
+ * Enter the number of elements in array:-
+ * 1 2 3 4
+ * 24
+ */
+
 import java.util.Scanner;
 
 public class Product

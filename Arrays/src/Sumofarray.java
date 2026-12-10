@@ -1,3 +1,18 @@
+/*
+ * Reads n numbers and prints their sum.
+ *
+ * Input:
+ * 5
+ * 1 2 3 4 5
+ *
+ * Output:
+ * Enter the number of index :-
+ * 5
+ * Enter the number of elements in array:-
+ * 1 2 3 4 5
+ * 15
+ */
+
 import java.util.Scanner;
 
 public class Sumofarray
@@ -17,7 +32,7 @@ public class Sumofarray
         }
         // printing an array
         for(int i = 0 ; i<arr.length;i++){
-            sum = arr[i];
+            sum += arr[i];
         }
         System.out.println(sum);
 

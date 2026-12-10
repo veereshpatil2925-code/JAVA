@@ -1,3 +1,10 @@
+/*
+ * Prints the product of all elements (1 x 2 x ... x 9).
+ *
+ * Output:
+ * 362880
+ */
+
 public class productarray
 {
     static void main() {

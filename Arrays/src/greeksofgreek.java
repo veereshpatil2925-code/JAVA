@@ -1,3 +1,11 @@
+/*
+ * Prints the elements smaller than 9, then how many there are.
+ *
+ * Output:
+ * 1 2 8 4 5 8 7 6
+ * 8
+ */
+
 public class greeksofgreek
 {
     static void main(String[] args)

@@ -1,3 +1,19 @@
+/*
+ * Linear search: reads n numbers and a target, then prints where the target is.
+ *
+ * Input:
+ * 5
+ * 10 20 30 40 50
+ * 30
+ *
+ * Output:
+ * Enter size of array: 5
+ * Enter 5 elements:
+ * 10 20 30 40 50
+ * Enter element to search: 30
+ * 30 found at index 2
+ */
+
 import java.util.Scanner;
 
 public class Search {

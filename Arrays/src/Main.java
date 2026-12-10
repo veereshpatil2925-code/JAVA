@@ -1,3 +1,15 @@
+/*
+ * IntelliJ starter program: prints a welcome message and counts from 1 to 5.
+ *
+ * Output:
+ * Hello and welcome!
+ * i = 1
+ * i = 2
+ * i = 3
+ * i = 4
+ * i = 5
+ */
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {

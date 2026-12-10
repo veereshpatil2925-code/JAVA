@@ -1,3 +1,19 @@
+/*
+ * Reads n numbers and prints the maximum, then the minimum.
+ *
+ * Input:
+ * 5
+ * 3 9 1 7 5
+ *
+ * Output:
+ * enter the number of index in array:-
+ * 5
+ * enter the number of elements in array :-
+ * 3 9 1 7 5
+ * 9
+ * 1
+ */
+
 import java.util.Scanner;
 
 public class Maximum
