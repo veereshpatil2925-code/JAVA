@@ -1,5 +1,20 @@
 package Methods_java;
 
+/*
+ * Prints Pascal's triangle with n rows using a factorial method.
+ *
+ * Input:
+ * 5
+ *
+ * Output:
+ * Enter the number :- 5
+ *         1
+ *       1   1
+ *     1   2   1
+ *   1   3   3   1
+ * 1   4   6   4   1
+ */
+
 import java.util.Scanner;
 
 public class Pascal

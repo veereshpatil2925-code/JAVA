@@ -1,5 +1,13 @@
 package Methods_java;
 
+/*
+ * Passes values to methods that print their sum and difference.
+ *
+ * Output:
+ * 7
+ * 1
+ */
+
 public class passing
 {
     static void main(String[] args)

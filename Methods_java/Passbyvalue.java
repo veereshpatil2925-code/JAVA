@@ -1,5 +1,17 @@
 package Methods_java;
 
+/*
+ * Pass by value: swapping inside a method does not change the variables in main.
+ *
+ * Input:
+ * 4 7
+ *
+ * Output:
+ * 4 7
+ * 4 7
+ * 7 4
+ */
+
 import java.util.Scanner;
 
 public class Passbyvalue

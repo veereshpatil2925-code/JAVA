@@ -1,7 +1,16 @@
 // Write a method to calculate the factorial of a number.
 package Methods_java;
 
-import com.sun.source.tree.BreakTree;
+/*
+ * Reads a number and prints its factorial using a method.
+ *
+ * Input:
+ * 5
+ *
+ * Output:
+ * 5
+ * the factorial of the number is :- 120
+ */
 
 import java.util.Scanner;
 

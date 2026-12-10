@@ -1,5 +1,18 @@
 package Methods_java;
 
+/*
+ * Prints a name, then a 6 x 6 square of stars using a method.
+ *
+ * Output:
+ * Veeresh patil
+ * * * * * * *
+ * * * * * * *
+ * * * * * * *
+ * * * * * * *
+ * * * * * * *
+ * * * * * * *
+ */
+
 public class Simpleprograam
 {
     public static void loop()

@@ -1,5 +1,16 @@
 package Methods_java;
 
+/*
+ * Combinations (nCr): reads n and r and prints n! / (r! x (n-r)!).
+ *
+ * Input:
+ * 5 2
+ *
+ * Output:
+ * 5 2
+ * 10
+ */
+
 import java.util.Scanner;
 
 public class Combinations
@@ -21,6 +32,6 @@ public class Combinations
         int r = sc.nextInt();
         int ncr = fact(n)/(fact(r) * fact(n-r));
         int pcr = fact(n)/fact(n - r);
-        System.out.println(pcr);
+        System.out.println(ncr);
     }
 }

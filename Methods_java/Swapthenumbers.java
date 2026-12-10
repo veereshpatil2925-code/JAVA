@@ -1,5 +1,17 @@
 package Methods_java;
 
+/*
+ * Reads two numbers and swaps them using a temp variable.
+ *
+ * Input:
+ * 4 7
+ *
+ * Output:
+ * 4 7
+ * 7
+ * 4
+ */
+
 import java.util.Scanner;
 
 public class Swapthenumbers
