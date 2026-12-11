@@ -1,14 +1,5 @@
 package loops.BasicLoopsQuestions;
 
-/*
- * Execution Output:
- *
- * Input: 1234 -> Output: 4321
- * Input: 1200 -> Output: 21 (trailing zeros are dropped)
- * Input: -567 -> Output: -765
- * Input: 7 -> Output: 7
- */
-
 import java.util.Scanner;
 
 public class Reverese {
@@ -26,3 +17,12 @@ public class Reverese {
     }
 
 }
+
+/*
+ * Execution Output:
+ *
+ * Input: 1234 -> Output: 4321
+ * Input: 1200 -> Output: 21 (trailing zeros are dropped)
+ * Input: -567 -> Output: -765
+ * Input: 7 -> Output: 7
+ */
